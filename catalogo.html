@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Catálogo de Productos | Minimarket ESENCIAL — Delivery Trujillo</title>
+  <meta name="description" content="Explora el catálogo completo de Minimarket ESENCIAL: lácteos, abarrotes, bebidas, limpieza, snacks y panadería con delivery rápido en Trujillo." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Pacifico&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- Componente Cabecera (components/header.js) -->
+  <esencial-header active="catalogo"></esencial-header>
+
+  <main>
+
+    <!-- ================= BANNER DE PÁGINA ================= -->
+    <section class="page-banner">
+      <div class="container">
+        <div class="page-breadcrumb">
+          <a href="index.html"><i class="fa-solid fa-house"></i> Inicio</a>
+          <span>/</span>
+          <span>Catálogo</span>
+        </div>
+        <h1>Catálogo de <span>Productos</span></h1>
+        <p>
+          Todo lo que necesitas, en un solo lugar. Filtra por categoría, busca tu marca favorita y arma tu pedido con delivery en Trujillo.
+        </p>
+      </div>
+    </section>
+
+    <!-- ================= CATÁLOGO INTERACTIVO ================= -->
+    <section class="section section-cream" style="padding-top: 42px;">
+      <div class="container">
+        <div class="catalog-toolbar">
+          <div class="search-box">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" id="catalogSearch" placeholder="Buscar producto, marca o código..." autocomplete="off" />
+            <button type="button" class="search-clear-btn" id="searchClearBtn" title="Limpiar búsqueda" aria-label="Limpiar búsqueda">
+              <i class="fa-solid fa-circle-xmark"></i>
+            </button>
+          </div>
+
+          <div class="category-pills" id="categoryPills" role="tablist" aria-label="Filtrar por categoría">
+            <button type="button" class="cat-pill active" data-category="todos">Todos</button>
+            <button type="button" class="cat-pill" data-category="lacteos">Lácteos</button>
+            <button type="button" class="cat-pill" data-category="abarrotes">Abarrotes</button>
+            <button type="button" class="cat-pill" data-category="bebidas">Bebidas</button>
+            <button type="button" class="cat-pill" data-category="limpieza">Limpieza</button>
+            <button type="button" class="cat-pill" data-category="snacks">Snacks</button>
+            <button type="button" class="cat-pill" data-category="panaderia">Panadería</button>
+          </div>
+
+          <div>
+            <select class="sort-select" id="catalogSort" aria-label="Ordenar productos">
+              <option value="relevancia">Ordenar: Destacados</option>
+              <option value="precio-asc">Precio: Menor a Mayor</option>
+              <option value="precio-desc">Precio: Mayor a Menor</option>
+              <option value="nombre-asc">Nombre: A - Z</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="catalog-status-bar">
+          <span>Mostrando <strong id="catalogCount">0</strong> productos disponibles</span>
+          <button type="button" class="btn-reset-filters" id="resetFiltersBtn">
+            <i class="fa-solid fa-xmark"></i> Quitar filtros
+          </button>
+        </div>
+
+        <div class="products-grid" id="productsGrid"></div>
+      </div>
+    </section>
+
+    <!-- ================= FRANJA PEDIDO DIRECTO ================= -->
+    <div class="banner-blue-strip">
+      <div class="container blue-strip-grid">
+        <div class="strip-item">
+          <button type="button" class="strip-cta-btn" id="openRequestModalBtn" title="Haz clic para solicitar un producto que no ves en el catálogo">
+            <div class="strip-icon-circle"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+            <div style="text-align: left;">
+              <span class="strip-text-main">¿NO ENCUENTRAS</span>
+              <span class="strip-text-gold">ALGO? <small class="strip-action-pill">¡Pídelo aquí!</small></span>
+            </div>
+          </button>
+        </div>
+
+        <div class="strip-item">
+          <a href="https://wa.me/51926292514?text=Hola%20Minimarket%20ESENCIAL%2C%20quisiera%20consultar%20por%20un%20producto" target="_blank" rel="noopener" style="display:flex; align-items:center; gap:14px;">
+            <div class="strip-icon-circle wa"><i class="fa-brands fa-whatsapp"></i></div>
+            <div>
+              <span class="strip-text-sub">Consúltanos por WhatsApp</span>
+              <span class="strip-wa-phone">926 292 514</span>
+            </div>
+          </a>
+        </div>
+
+        <div class="strip-item">
+          <div class="strip-icon-circle"><i class="fa-solid fa-clock"></i></div>
+          <div>
+            <span class="strip-text-main">ATENCIÓN</span>
+            <span class="strip-text-gold">7 AM - 10 PM</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- Componentes independientes reutilizables (puedes quitar o agregar cualquiera) -->
+  <esencial-footer></esencial-footer>
+  <esencial-cart></esencial-cart>
+  <esencial-whatsapp></esencial-whatsapp>
+
+  <!-- Componentes Web (archivos independientes) -->
+  <script defer src="components/header.js"></script>
+  <script defer src="components/footer.js"></script>
+  <script defer src="components/cart.js"></script>
+  <script defer src="components/whatsapp.js"></script>
+
+  <!-- Datos y lógica del sitio -->
+  <script defer src="js/products.js"></script>
+  <script defer src="js/cart.js"></script>
+  <script defer src="js/app.js"></script>
+</body>
+</html>

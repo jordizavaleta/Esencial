@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ESENCIAL | Lo que necesitas cuando lo necesitas — Minimarket en Trujillo</title>
+  <meta name="description" content="Minimarket ESENCIAL en Trujillo, La Libertad. Todo lo que necesitas en un solo lugar: abarrotes, lácteos, bebidas, limpieza y delivery rápido por WhatsApp al 926 292 514." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Pacifico&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- Componente Cabecera (components/header.js) -->
+  <esencial-header active="inicio"></esencial-header>
+
+  <main>
+
+    <!-- ================= HERO PRINCIPAL DINÁMICO ================= -->
+    <section class="hero-section">
+      <div class="hero-ambient-orbs" aria-hidden="true">
+        <div class="ambient-orb orb-red"></div>
+        <div class="ambient-orb orb-gold" data-parallax="24"></div>
+        <div class="ambient-orb orb-blue" data-parallax="-20"></div>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-brush-pill">
+            <i class="fa-solid fa-sparkles"></i>
+            TODO LO QUE <span>NECESITAS,</span> EN UN SOLO LUGAR
+          </div>
+
+          <h1 class="hero-title">
+            ESENCIAL<span class="hero-title-accent"><i class="fa-solid fa-sun"></i></span>
+          </h1>
+
+          <div class="hero-slogan-wrap">
+            <span class="hero-slogan-top">Lo que necesitas</span>
+            <span class="hero-slogan-highlight">cuando lo necesitas</span>
+          </div>
+
+          <!-- Rotador dinámico de beneficios -->
+          <div class="hero-live-rotator" aria-live="polite">
+            <i id="heroRotatorIcon" class="fa-solid fa-basket-shopping"></i>
+            <span id="heroRotatorText" class="rotator-text">Abarrotes y productos para tu hogar</span>
+          </div>
+
+          <p class="hero-description">
+            Tu minimarket online de confianza con delivery en <strong>Trujillo, La Libertad</strong>. Abarrotes, lácteos, bebidas, limpieza y todo para tu hogar con atención rápida, precios justos y <strong>entrega rápida y segura</strong>.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="catalogo.html" class="btn btn-primary">
+              <i class="fa-solid fa-bag-shopping"></i> Explorar Catálogo
+            </a>
+            <a href="https://wa.me/51926292514?text=Hola%20Minimarket%20ESENCIAL%2C%20deseo%20realizar%20un%20pedido%20con%20delivery%20en%20Trujillo" target="_blank" rel="noopener" class="btn btn-whatsapp">
+              <i class="fa-brands fa-whatsapp" style="font-size: 19px;"></i> Pedir por WhatsApp
+            </a>
+          </div>
+
+          <div class="hero-payments">
+            <span><i class="fa-solid fa-shield-check" style="color: var(--wa-green);"></i> Pagos aceptados:</span>
+            <span class="pay-chip">Yape</span>
+            <span class="pay-chip">Plin</span>
+            <span class="pay-chip">Efectivo</span>
+            <span class="pay-chip">Tarjetas</span>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="banner-tilt-wrap">
+            <button type="button" class="hero-float-chip" id="heroFloatChip" title="Ver oferta destacada">
+              <img src="images/products/leche-gloria.png" alt="Top del día" />
+              <span>Top del día<em>S/ 4.20</em></span>
+            </button>
+
+            <div class="banner-frame" id="openBannerLightbox" title="Haz clic para ver el banner completo">
+              <img src="images/banner-esencial.jpg" alt="Banner oficial de Minimarket ESENCIAL - Lo que necesitas cuando lo necesitas - Delivery Trujillo 926 292 514" />
+              <span class="banner-zoom-hint">
+                <i class="fa-solid fa-magnifying-glass-plus"></i> Ver banner
+              </span>
+            </div>
+          </div>
+
+          <div class="hero-floating-cards">
+            <div class="floating-stat-card">
+              <div class="floating-stat-icon blue"><i class="fa-solid fa-motorcycle"></i></div>
+              <div>
+                <strong>Delivery Express</strong>
+                <span>Entregas en menos de 30 min</span>
+              </div>
+            </div>
+            <div class="floating-stat-card">
+              <div class="floating-stat-icon green"><i class="fa-solid fa-check-double"></i></div>
+              <div>
+                <strong>Calidad Garantizada</strong>
+                <span>Productos frescos todos los días</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FRANJA AZUL DEL BANNER ================= -->
+    <div class="banner-blue-strip">
+      <div class="container blue-strip-grid">
+        <div class="strip-item">
+          <div class="strip-icon-circle"><i class="fa-solid fa-truck-fast"></i></div>
+          <div>
+            <span class="strip-text-main">DELIVERY</span>
+            <span class="strip-text-gold">DISPONIBLE</span>
+          </div>
+        </div>
+
+        <div class="strip-item">
+          <a href="https://wa.me/51926292514?text=Hola%20Minimarket%20ESENCIAL%2C%20quisiera%20hacer%20un%20pedido" target="_blank" rel="noopener" style="display:flex; align-items:center; gap:14px;">
+            <div class="strip-icon-circle wa"><i class="fa-brands fa-whatsapp"></i></div>
+            <div>
+              <span class="strip-text-sub">Haz tu pedido por WhatsApp</span>
+              <span class="strip-wa-phone">926 292 514</span>
+            </div>
+          </a>
+        </div>
+
+        <div class="strip-item">
+          <a href="contacto.html" style="display:flex; align-items:center; gap:14px;">
+            <div class="strip-icon-circle"><i class="fa-solid fa-motorcycle"></i></div>
+            <div>
+              <span class="strip-text-sub">Zona de Delivery</span>
+              <span class="strip-text-gold">Trujillo, La Libertad</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- ================= 4 BENEFICIOS DEL BANNER ================= -->
+    <section class="benefits-section" aria-label="Beneficios de comprar en ESENCIAL">
+      <div class="container benefits-grid">
+        <div class="benefit-card" data-reveal style="--reveal-delay: 0ms;">
+          <div class="benefit-icon"><i class="fa-solid fa-basket-shopping"></i></div>
+          <div>
+            <h4>Abarrotes y productos para tu hogar</h4>
+            <p>Todo lo esencial para tu despensa y familia en un solo lugar.</p>
+          </div>
+        </div>
+
+        <div class="benefit-card" data-reveal style="--reveal-delay: 80ms;">
+          <div class="benefit-icon"><i class="fa-solid fa-award"></i></div>
+          <div>
+            <h4>Productos de calidad al mejor precio</h4>
+            <p>Marcas líderes y promociones permanentes para tu ahorro.</p>
+          </div>
+        </div>
+
+        <div class="benefit-card" data-reveal style="--reveal-delay: 160ms;">
+          <div class="benefit-icon"><i class="fa-regular fa-clock"></i></div>
+          <div>
+            <h4>Atención rápida y personalizada</h4>
+            <p>Te respondemos al instante por WhatsApp para armar tu pedido.</p>
+          </div>
+        </div>
+
+        <div class="benefit-card" data-reveal style="--reveal-delay: 240ms;">
+          <div class="benefit-icon"><i class="fa-solid fa-motorcycle"></i></div>
+          <div>
+            <h4>Delivery rápido y seguro</h4>
+            <p>Llevamos tu pedido puntual y bien cuidado hasta tu puerta.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CATEGORÍAS ================= -->
+    <section class="section section-white">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="section-badge"><i class="fa-solid fa-layer-group"></i> Nuestros Departamentos</span>
+          <h2 class="section-title">Explora por <span>Categoría</span></h2>
+          <p class="section-description">
+            Elige un departamento para ir directamente a esa sección en nuestro catálogo online.
+          </p>
+        </div>
+
+        <div class="categories-grid" id="categoriesGrid"></div>
+      </div>
+    </section>
+
+    <!-- ================= PRODUCTOS DESTACADOS CON FILTRO RÁPIDO ================= -->
+    <section class="section section-cream">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="section-badge"><i class="fa-solid fa-fire"></i> Lo Más Pedido</span>
+          <h2 class="section-title">Productos <span>Destacados</span></h2>
+          <p class="section-description">
+            Filtra al instante o agrega tus favoritos al carrito y envíalos por WhatsApp con un solo clic.
+          </p>
+        </div>
+
+        <div class="home-filter-tabs" id="homeFilterTabs" data-reveal>
+          <button type="button" class="home-tab-btn active" data-home-cat="todos">✨ Todos</button>
+          <button type="button" class="home-tab-btn" data-home-cat="lacteos">🥛 Lácteos</button>
+          <button type="button" class="home-tab-btn" data-home-cat="abarrotes">🍚 Abarrotes</button>
+          <button type="button" class="home-tab-btn" data-home-cat="bebidas">🥤 Bebidas</button>
+          <button type="button" class="home-tab-btn" data-home-cat="limpieza">🧼 Limpieza</button>
+          <button type="button" class="home-tab-btn" data-home-cat="panaderia">🍞 Panadería</button>
+        </div>
+
+        <div class="products-grid" id="featuredProductsGrid"></div>
+
+        <div style="text-align: center; margin-top: 40px;" data-reveal>
+          <a href="catalogo.html" class="btn btn-primary">
+            <i class="fa-solid fa-list-check"></i> Ver Todo el Catálogo Completo (<span id="totalProductsCount">15</span> productos)
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CÓMO PEDIR EN 3 PASOS ================= -->
+    <section class="section section-white">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="section-badge"><i class="fa-solid fa-bolt"></i> Compra Súper Fácil</span>
+          <h2 class="section-title">Haz tu pedido en <span>3 pasos</span></h2>
+          <p class="section-description">
+            Sin registros complicados ni colas. Recibe tus compras directamente en tu hogar.
+          </p>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card" data-reveal style="--reveal-delay: 0ms;">
+            <div class="step-circle">
+              <span class="step-number">1</span>
+              <i class="fa-solid fa-basket-shopping"></i>
+            </div>
+            <h3>Elige tus productos</h3>
+            <p>Explora el catálogo y agrega al carrito abarrotes, lácteos, bebidas y productos de limpieza.</p>
+          </div>
+
+          <div class="step-card step-wa" data-reveal style="--reveal-delay: 120ms;">
+            <div class="step-circle">
+              <span class="step-number">2</span>
+              <i class="fa-brands fa-whatsapp"></i>
+            </div>
+            <h3>Envía por WhatsApp</h3>
+            <p>Tu carrito arma automáticamente el mensaje con el detalle y total para enviarlo al <strong>926 292 514</strong>.</p>
+          </div>
+
+          <div class="step-card step-gold" data-reveal style="--reveal-delay: 240ms;">
+            <div class="step-circle">
+              <span class="step-number">3</span>
+              <i class="fa-solid fa-motorcycle"></i>
+            </div>
+            <h3>Recibe tu delivery</h3>
+            <p>Llevamos tu pedido rápido y seguro en Trujillo. Paga cómodo con Yape, Plin, tarjeta o efectivo.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= OFERTAS ESPECIALES ================= -->
+    <section class="section section-cream">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="section-badge"><i class="fa-solid fa-percent"></i> Promociones de la Semana</span>
+          <h2 class="section-title">Ofertas que <span>Ahorran</span></h2>
+          <p class="section-description">
+            Aprovecha precios especiales en básicos de despensa y desayunos para tu familia.
+          </p>
+        </div>
+
+        <div class="deals-grid">
+          <div class="deal-card blue-deal" data-reveal="scale">
+            <div class="deal-content">
+              <span class="deal-tag">Ahorro en Despensa</span>
+              <h3>Semana del Abarrote Esencial</h3>
+              <p>Arroz Costeño, Aceite Primor, Azúcar Rubia, Atún Primor y Mirella con descuentos directos para tu cocina.</p>
+              <a href="catalogo.html?cat=abarrotes" class="btn btn-gold" style="padding: 10px 20px; font-size: 14px;">
+                <i class="fa-solid fa-arrow-right"></i> Ver Abarrotes
+              </a>
+            </div>
+            <div class="deal-visual">
+              <img src="images/products/aceite-primor.png" alt="Aceite Vegetal Primor" />
+            </div>
+          </div>
+
+          <div class="deal-card red-deal" data-reveal="scale" style="--reveal-delay: 100ms;">
+            <div class="deal-content">
+              <span class="deal-tag">Desayunos en Familia</span>
+              <h3>Lácteos, Mermelada y Panetón GN</h3>
+              <p>Leche Gloria, Leche Condensada Nestlé, Mermelada Doña Gumi y Panetón GN con frescura garantizada.</p>
+              <a href="catalogo.html?cat=panaderia" class="btn btn-gold" style="padding: 10px 20px; font-size: 14px;">
+                <i class="fa-solid fa-arrow-right"></i> Ver Desayunos
+              </a>
+            </div>
+            <div class="deal-visual">
+              <img src="images/products/leche-gloria.png" alt="Leche Evaporada Gloria" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TESTIMONIOS ================= -->
+    <section class="section section-white">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="section-badge"><i class="fa-solid fa-star"></i> Clientes Felices</span>
+          <h2 class="section-title">Lo que dicen nuestros <span>Clientes</span></h2>
+          <p class="section-description">
+            Familias en Trujillo que eligen Minimarket ESENCIAL para sus compras diarias y pedidos a domicilio.
+          </p>
+        </div>
+
+        <div class="testimonials-grid">
+          <div class="testimonial-card" data-reveal style="--reveal-delay: 0ms;">
+            <div>
+              <div class="testimonial-stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+              <p class="testimonial-text">
+                "Hice mi pedido por WhatsApp desde el trabajo y en menos de 25 minutos ya estaba en mi casa. Todo llegó fresco, bien empacado y pude pagar con Yape al instante."
+              </p>
+            </div>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">MC</div>
+              <div>
+                <strong>María Castillo</strong>
+                <span>Cliente Delivery · Trujillo</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card" data-reveal style="--reveal-delay: 100ms;">
+            <div>
+              <div class="testimonial-stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+              <p class="testimonial-text">
+                "Excelentes precios en abarrotes y productos Gloria. Lo mejor es la atención personalizada: siempre te confirman stock al toque y te avisan cuando sale el motorizado."
+              </p>
+            </div>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">JR</div>
+              <div>
+                <strong>Jorge Ramírez</strong>
+                <span>Cliente Frecuente · Trujillo</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card" data-reveal style="--reveal-delay: 200ms;">
+            <div>
+              <div class="testimonial-stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+              <p class="testimonial-text">
+                "De verdad encuentras todo lo que necesitas en un solo lugar. Desde leche, arroz y aceite hasta detergente y papel higiénico, sin tener que salir de casa."
+              </p>
+            </div>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">LV</div>
+              <div>
+                <strong>Lucía Vásquez</strong>
+                <span>Cliente Delivery · Trujillo</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Componentes independientes reutilizables (puedes quitar o agregar cualquiera) -->
+  <esencial-footer></esencial-footer>
+  <esencial-cart></esencial-cart>
+  <esencial-whatsapp></esencial-whatsapp>
+
+  <!-- Componentes Web (archivos independientes) -->
+  <script defer src="components/header.js"></script>
+  <script defer src="components/footer.js"></script>
+  <script defer src="components/cart.js"></script>
+  <script defer src="components/whatsapp.js"></script>
+
+  <!-- Datos y lógica del sitio -->
+  <script defer src="js/products.js"></script>
+  <script defer src="js/cart.js"></script>
+  <script defer src="js/app.js"></script>
+</body>
+</html>

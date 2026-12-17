@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contacto y Pedidos | Minimarket ESENCIAL — Delivery Trujillo</title>
+  <meta name="description" content="Comunícate con Minimarket ESENCIAL para pedidos y delivery rápido en Trujillo, La Libertad por WhatsApp al 926 292 514." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Pacifico&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- Componente Cabecera (components/header.js) -->
+  <esencial-header active="contacto"></esencial-header>
+
+  <main>
+
+    <!-- ================= BANNER DE PÁGINA ================= -->
+    <section class="page-banner">
+      <div class="container">
+        <div class="page-breadcrumb">
+          <a href="index.html"><i class="fa-solid fa-house"></i> Inicio</a>
+          <span>/</span>
+          <span>Contacto</span>
+        </div>
+        <h1>Canales de <span>Atención</span></h1>
+        <p>
+          Escríbenos directamente por WhatsApp al 926 292 514 o envíanos tu consulta desde el formulario para atenderte al instante.
+        </p>
+      </div>
+    </section>
+
+    <!-- ================= CANALES DIRECTOS Y FORMULARIO ================= -->
+    <section class="section section-cream">
+      <div class="container">
+        <div class="contact-grid">
+          <!-- Canales Directos -->
+          <div class="contact-card" data-reveal>
+            <h3>Atención Rápida y Personalizada</h3>
+
+            <div class="info-row">
+              <div class="info-icon wa"><i class="fa-brands fa-whatsapp"></i></div>
+              <div class="info-text">
+                <h4>WhatsApp Pedidos &amp; Delivery</h4>
+                <a href="https://wa.me/51926292514" target="_blank" rel="noopener" class="wa-link">926 292 514</a>
+                <p style="font-size: 12.5px; color: var(--text-muted);">Respuesta inmediata para cotizaciones y envíos.</p>
+              </div>
+            </div>
+
+            <div class="info-row">
+              <div class="info-icon"><i class="fa-solid fa-motorcycle"></i></div>
+              <div class="info-text">
+                <h4>Servicio de Delivery</h4>
+                <p><strong>Cobertura en Trujillo, La Libertad</strong></p>
+                <p style="font-size: 12.5px; color: var(--text-muted);">Envío gratis en compras mayores a S/ 50.00.</p>
+              </div>
+            </div>
+
+            <div class="info-row">
+              <div class="info-icon"><i class="fa-solid fa-clock"></i></div>
+              <div class="info-text">
+                <h4>Horario de Atención</h4>
+                <p>Lunes a Domingo: <strong>7:00 AM - 10:00 PM</strong></p>
+                <p style="font-size: 12.5px; color: var(--text-muted);">Feriados atendemos en horario normal.</p>
+              </div>
+            </div>
+
+            <div class="info-row">
+              <div class="info-icon"><i class="fa-solid fa-wallet"></i></div>
+              <div class="info-text">
+                <h4>Medios de Pago</h4>
+                <p>Aceptamos <strong>Yape, Plin, Tarjetas y Efectivo</strong> contra entrega.</p>
+              </div>
+            </div>
+
+            <div style="margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--cream-border);">
+              <h4 style="font-size: 14px; margin-bottom: 12px; color: var(--blue-dark);">Síguenos en nuestras redes</h4>
+              <div class="contact-social-links">
+                <a href="https://www.facebook.com/EsencialMarket/about?locale=es_LA" target="_blank" rel="noopener" class="social-pill fb">
+                  <i class="fa-brands fa-facebook-f"></i> Facebook
+                </a>
+                <a href="https://www.tiktok.com/@esencial.market?lang=es" target="_blank" rel="noopener" class="social-pill tt">
+                  <i class="fa-brands fa-tiktok"></i> TikTok
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Formulario conectado directamente a WhatsApp -->
+          <div class="contact-card" data-reveal style="--reveal-delay: 100ms;">
+            <h3>Envíanos un Mensaje</h3>
+            <p style="font-size: 13.5px; color: var(--text-muted); margin: -12px 0 18px;">
+              Completa tus datos y tu mensaje se abrirá listo en nuestro WhatsApp oficial <strong>926 292 514</strong>.
+            </p>
+
+            <div class="contact-success" id="contactSuccess">
+              <i class="fa-solid fa-circle-check"></i>
+              <h4>¡Mensaje Listo en WhatsApp!</h4>
+              <p id="contactSuccessText"></p>
+              <div class="contact-success-actions">
+                <a href="#" target="_blank" rel="noopener" class="btn btn-whatsapp" id="contactWaFollowup" style="padding: 10px 18px; font-size: 13.5px;">
+                  <i class="fa-brands fa-whatsapp"></i> Abrir WhatsApp nuevamente
+                </a>
+                <button type="button" class="btn btn-outline" id="resetContactFormBtn" style="padding: 10px 18px; font-size: 13.5px;">
+                  <i class="fa-solid fa-rotate-left"></i> Nuevo mensaje
+                </button>
+              </div>
+            </div>
+
+            <form id="contactForm" novalidate>
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label for="contactNombre">Tu Nombre *</label>
+                  <input type="text" id="contactNombre" class="form-control" placeholder="Ej. Ana Torres" required />
+                  <span class="field-error" id="errNombre">Ingresa tu nombre completo.</span>
+                </div>
+                <div class="form-group">
+                  <label for="contactTelefono">Teléfono / Celular *</label>
+                  <input type="tel" id="contactTelefono" class="form-control" placeholder="Ej. 926 292 514" required />
+                  <span class="field-error" id="errTelefono">Ingresa un número válido (mín. 7 dígitos).</span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="contactMotivo">Motivo de Consulta</label>
+                <select id="contactMotivo" class="form-control">
+                  <option value="pedido">Pedido a Domicilio</option>
+                  <option value="consulta">Consulta de Stock o Precios</option>
+                  <option value="proveedor">Propuesta de Proveedor</option>
+                  <option value="sugerencia">Sugerencia o Consulta General</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="contactMensaje">Tu Mensaje *</label>
+                <textarea id="contactMensaje" rows="4" class="form-control" placeholder="Cuéntanos qué productos necesitas o en qué podemos ayudarte..." required></textarea>
+                <span class="field-error" id="errMensaje">Escribe un mensaje de al menos 8 caracteres.</span>
+              </div>
+
+              <button type="submit" class="btn btn-whatsapp" style="width: 100%;">
+                <i class="fa-brands fa-whatsapp" style="font-size: 20px;"></i> Enviar Mensaje por WhatsApp
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Sin <esencial-whatsapp> aquí para no repetir botones de WhatsApp en Contacto -->
+  <esencial-footer></esencial-footer>
+  <esencial-cart></esencial-cart>
+
+  <!-- Componentes Web (archivos independientes) -->
+  <script defer src="components/header.js"></script>
+  <script defer src="components/footer.js"></script>
+  <script defer src="components/cart.js"></script>
+
+  <!-- Datos y lógica del sitio -->
+  <script defer src="js/products.js"></script>
+  <script defer src="js/cart.js"></script>
+  <script defer src="js/app.js"></script>
+</body>
+</html>
